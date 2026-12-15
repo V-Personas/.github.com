@@ -17,5 +17,5 @@ V Personas is an international artificial intelligence, workflow automation, and
 ### Connect
 
 * **Website:** [vpersonas.com](https://vpersonas.com)
-* **LinkedIn:** [V Personas](https://www.linkedin.com/company/vpersonas)
-* **Founder:** [Mazhér Muhammad](https://github.com/mazher-muhammad)
+* **LinkedIn:** [V Personas](https://www.linkedin.com/company/v-personas)
+* **Founder:** [Mazhér Muhammad](https://github.com/mazhergit)
